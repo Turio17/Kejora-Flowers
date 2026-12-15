@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --kejora-bg: #faf8f6;
+  --kejora-linen: #f2ede7;
+  --kejora-ink: #574d4b;
+  --kejora-ink-dark: #3d3533;
+  --kejora-muted: #8c807c;
+  --kejora-border: #e5ded7;
+  --kejora-accent: #b88b84;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--kejora-bg);
+  color: var(--kejora-ink-dark);
+}
+
+.font-kejora-script {
+  font-family: "Satisfy", cursive;
+}
+
+.font-kejora-serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.bg-kejora-bg {
+  background-color: var(--kejora-bg);
+}
+
+.bg-kejora-linen {
+  background-color: var(--kejora-linen);
+}
+
+.bg-kejora-ink {
+  background-color: var(--kejora-ink);
+}
+
+.hover\:bg-kejora-ink-dark:hover {
+  background-color: var(--kejora-ink-dark);
+}
+
+.text-kejora-ink {
+  color: var(--kejora-ink);
+}
+
+.text-kejora-ink-dark {
+  color: var(--kejora-ink-dark);
+}
+
+.text-kejora-muted {
+  color: var(--kejora-muted);
+}
+
+.border-kejora-border {
+  border-color: var(--kejora-border);
+}

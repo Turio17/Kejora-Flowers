@@ -1,0 +1,22 @@
+# Kredensial & Environment Variables (WAJIB DIABAIKAN)
+.env
+.env.*
+*.env
+
+# Python Virtual Environment & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node.js & Hasil Build Frontend
+node_modules/
+dist/
+.vite/
+
+# Sistem Operasi & Editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kejoraflowersgr — Since 2016 | Florist & Custom Bouquet Singaraja, Bali</title>
+    <link
+      id="favicon"
+      rel="icon"
+      type="image/jpeg"
+      href="/logo-kejora.jpeg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Satisfy&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        const sources = ["/logo-kejora.jpeg", "/logo-kejora.png"];
+        const link = document.getElementById("favicon");
+
+        function tryLoad(index) {
+          if (index >= sources.length) return;
+          const img = new Image();
+          img.onload = function () {
+            const size = 64;
+            const canvas = document.createElement("canvas");
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext("2d");
+
+            ctx.beginPath();
+            ctx.arc(size / 2, size / 2, size / 2, 0, Math.PI * 2);
+            ctx.closePath();
+            ctx.clip();
+
+            const minSide = Math.min(img.width, img.height);
+            const cropSize = minSide / 1.38;
+            const sx = (img.width - cropSize) / 2;
+            const sy = (img.height - cropSize) / 2;
+
+            ctx.drawImage(img, sx, sy, cropSize, cropSize, 0, 0, size, size);
+            link.type = "image/png";
+            link.href = canvas.toDataURL("image/png");
+          };
+          img.onerror = function () {
+            tryLoad(index + 1);
+          };
+          img.src = sources[index];
+        }
+
+        tryLoad(0);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
